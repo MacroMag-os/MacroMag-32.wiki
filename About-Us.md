@@ -9,5 +9,6 @@ Repository: https://github.com/maldyrek/MacroMag-32
 
 MacroMag-32 – a 32-bit offline architecture based on magnetic modularity to fight e-waste. The first Python emulator is on my GitHub (GPL v3). I need C/Rust devs and engineers to help build the microkernel and figure out the hardware physics.
 MacroMag-32 Want To Get 5,000 functions,hidden bios,apps,bash,programs without using network all packages are bulit on system.
-To Society : Help Complicate The 
+To Society : Help Complicate The kernel, write 5.000 Programs to system inside,grow up the system.
+Add Pull A requests to grow system ! - Adrian Morawski (2026)
 
